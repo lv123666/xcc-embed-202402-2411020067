@@ -1,0 +1,12 @@
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.launch.bak
+__pycache__/
+*.pyc

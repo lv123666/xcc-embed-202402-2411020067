@@ -1,0 +1,61 @@
+Open On-Chip Debugger 0.12.0+dev-00664-g72f14cee6 (2026-04-16-14:04) [https://github.com/STMicroelectronics/OpenOCD]
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "swd". To override use 'transport select <transport>'.
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: JTAG supported
+Info : CMSIS-DAP: FW Version = 1.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 4000 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : [stm32f4x.cpu] Cortex-M4 r0p1 processor detected
+Info : [stm32f4x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : [stm32f4x.cpu] Examination succeed
+Info : starting gdb server for stm32f4x.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+=== RUN_MARK start ===
+S 0 00000000 00000245
+S 32 00000000 00000265
+S 63 00000000 00000284
+S 94 00000000 000002a3
+S 126 00000000 000002c3
+S 157 00000000 000002e2
+S 188 00000000 00000301
+S 219 00000000 0000031f
+S 250 00000000 0000033f
+S 281 00000000 0000035e
+S 312 00000000 0000037d
+S 342 00000000 0000039b
+S 373 00000000 000003ba
+S 403 00000000 000003d8
+S 433 00000000 000003f6
+S 464 00000000 00000415
+S 496 00000000 00000435
+S 527 00000000 00000454
+S 557 00000000 00000473
+S 589 00000000 00000492
+S 620 00000000 000004b1
+S 651 00000000 000004d0
+S 682 00000000 000004ef
+S 713 00000000 0000050e
+S 744 00000000 0000052d
+S 775 00000000 0000054c
+S 806 00000000 0000056b
+S 837 00000000 0000058a
+S 869 00000000 000005aa
+S 900 00000000 000005c9
+S 931 00000000 000005e8
+S 962 00000000 00000607
+S 992 00000000 00000625
+S 1024 00000000 00000645
+S 1055 00000000 00000664
+S 1085 00000000 00000682
+S 1117 00000000 000006a2
+S 1147 00000000 000006c0
+S 1178 00000000 000006df
+S 1209 00000000 000006fe
+=== RUN_MARK end ===
+shutdown command invoked

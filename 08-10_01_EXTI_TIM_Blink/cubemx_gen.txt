@@ -1,0 +1,6 @@
+config load "E:\GitHubDesktopSetup-x64\xcc-embed-202402-2411020067\08-10_01_EXTI_TIM_Blink\08-10_01_EXTI_TIM_Blink.ioc"
+project name 08-10_01_EXTI_TIM_Blink
+project toolchain STM32CubeIDE
+project path "E:\GitHubDesktopSetup-x64\xcc-embed-202402-2411020067\08-10_01_EXTI_TIM_Blink"
+project generate
+exit

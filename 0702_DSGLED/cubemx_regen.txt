@@ -1,0 +1,3 @@
+config load "E:/GitHubDesktopSetup-x64/xcc-embed-202402-2411020067/0702_DSGLED/DSGLCD_Lab/DSGLCD_Lab.ioc"
+project generate
+exit

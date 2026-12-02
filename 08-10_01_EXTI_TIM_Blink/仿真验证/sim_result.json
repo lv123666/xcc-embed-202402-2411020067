@@ -1,0 +1,269 @@
+{
+  "S1_连续5次按键": {
+    "press_count": 5,
+    "mode_changes_ms": [
+      321,
+      741,
+      1161,
+      1581,
+      2001
+    ],
+    "toggled_off_on_ms": [
+      500,
+      500,
+      500
+    ],
+    "full_period_ms": [
+      1000,
+      1000,
+      1000
+    ],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 500
+  },
+  "S2_长按2s": {
+    "press_count": 2,
+    "mode_changes_ms": [
+      321,
+      3221
+    ],
+    "toggled_off_on_ms": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "full_period_ms": [
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 500
+  },
+  "S3_短脉冲过滤": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      921
+    ],
+    "toggled_off_on_ms": [],
+    "full_period_ms": [],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 500
+  },
+  "S4_抖动尖峰": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      321
+    ],
+    "toggled_off_on_ms": [],
+    "full_period_ms": [],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 500
+  },
+  "S5_基础1s": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      221
+    ],
+    "toggled_off_on_ms": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "full_period_ms": [
+      1000,
+      1000,
+      1000,
+      1000
+    ],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 500
+  },
+  "S6_ARR1999未补偿": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      240
+    ],
+    "toggled_off_on_ms": [
+      1000,
+      1000
+    ],
+    "full_period_ms": [
+      2000,
+      2000
+    ],
+    "debounce_ms": 40,
+    "half_period_actual_ms": 1000
+  },
+  "S7_最终400ms": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      221
+    ],
+    "toggled_off_on_ms": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "full_period_ms": [
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400
+    ],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 200
+  },
+  "S8_ARR1999已补偿": {
+    "press_count": 1,
+    "mode_changes_ms": [
+      220
+    ],
+    "toggled_off_on_ms": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "full_period_ms": [
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400,
+      400
+    ],
+    "debounce_ms": 20,
+    "half_period_actual_ms": 200
+  },
+  "S9_多档速度参数表": {
+    "1000ms": {
+      "half_ticks": 500,
+      "toggle_ms": [
+        500
+      ],
+      "full_period_ms": [
+        1000
+      ]
+    },
+    "400ms": {
+      "half_ticks": 200,
+      "toggle_ms": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "full_period_ms": [
+        400,
+        400,
+        400,
+        400
+      ]
+    },
+    "200ms": {
+      "half_ticks": 100,
+      "toggle_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "full_period_ms": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "100ms": {
+      "half_ticks": 50,
+      "toggle_ms": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "full_period_ms": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  }
+}

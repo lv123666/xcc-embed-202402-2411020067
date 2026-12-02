@@ -1,0 +1,38 @@
+Open On-Chip Debugger 0.12.0+dev-00664-g72f14cee6 (2026-04-16-14:04) [https://github.com/STMicroelectronics/OpenOCD]
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : auto-selecting first available session transport "swd". To override use 'transport select <transport>'.
+Info : CMSIS-DAP: SWD supported
+Info : CMSIS-DAP: JTAG supported
+Info : CMSIS-DAP: FW Version = 1.0
+Info : CMSIS-DAP: Interface Initialised (SWD)
+Info : SWCLK/TCK = 1 SWDIO/TMS = 1 TDI = 1 TDO = 1 nTRST = 0 nRESET = 1
+Info : CMSIS-DAP: Interface ready
+Info : clock speed 4000 kHz
+Info : SWD DPIDR 0x2ba01477
+Info : [stm32f4x.cpu] Cortex-M4 r0p1 processor detected
+Info : [stm32f4x.cpu] target has 6 breakpoints, 4 watchpoints
+Info : [stm32f4x.cpu] Examination succeed
+Info : starting gdb server for stm32f4x.cpu on 3333
+Info : Listening on port 3333 for gdb connections
+R GPIOC_MODER 0x40020800: 00000000 
+R GPIOE_MODER 0x40021000: 00000000 
+R GPIOE_PUPDR 0x4002100c: 00000001 
+R GPIOE_IDR   0x40021010: 00000015 
+R GPIOF_MODER 0x40021400: 00001000 
+R GPIOF_PUPDR 0x4002140c: 00000000 
+R GPIOF_ODR   0x40021414: 00000000 
+R EXTI_IMR    0x40013c00: 00000001 
+R EXTI_RTSR   0x40013c04: 00000000 
+R EXTI_FTSR   0x40013c08: 00000000 
+R EXTI_PR     0x40013c14: 00000000 
+R NVIC_ISER0  0xe000e100: 00000040 
+R NVIC_ISER1  0xe000e104: 00400000 
+R NVIC_IPR6   0xe000e418: 00000000 
+R TIM6_CR1    0x40001000: 00000001 
+R TIM6_DIER   0x4000100c: 00000001 
+R TIM6_SR     0x40001010: 00000000 
+R TIM6_PSC    0x40001028: 00000053 
+R TIM6_ARR    0x4000102c: 000003e7 
+shutdown command invoked

@@ -1,0 +1,11 @@
+../Core/Src/app.c:38:17:App_NextIndex	16	static
+../Core/Src/app.c:45:6:App_Init	8	static
+../Core/Src/app.c:63:6:App_Task	24	static
+../Core/Src/app.c:142:6:HAL_UART_RxCpltCallback	24	static,ignoring_inline_asm
+../Core/Src/app.c:172:6:HAL_UART_ErrorCallback	16	static
+../Core/Src/app.c:183:6:App_SetEchoDelay	16	static
+../Core/Src/app.c:193:10:App_GetEchoDelay	4	static
+../Core/Src/app.c:197:10:App_GetRxTotal	4	static
+../Core/Src/app.c:202:10:App_GetTxTotal	4	static
+../Core/Src/app.c:207:10:App_GetRxOverflow	4	static
+../Core/Src/app.c:212:10:App_GetPending	16	static
